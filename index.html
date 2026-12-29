@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Personal VPS Backups</title>
+<style>
+:root{color-scheme:light dark;--ink:#102d32;--paper:#f7faf7;--accent:#006b58;--line:#b8d5cb}
+@media(prefers-color-scheme:dark){:root{--ink:#e7f3f0;--paper:#102226;--accent:#71e8c8;--line:#375c58}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.68 system-ui,sans-serif}
+main{margin:auto;max-width:42rem;padding:clamp(2.5rem,9vw,7rem) 6vw}
+svg{color:var(--accent);display:block;margin-bottom:2rem}
+h1,h2{line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.25rem,6vw,3.35rem);letter-spacing:-.045em;margin:0 0 2rem}
+h2{font-size:1.45rem;letter-spacing:-.025em;margin:2.3rem 0 1rem}
+a{color:var(--accent);font-weight:600;text-underline-offset:.24em}
+a:focus-visible{outline:3px solid;outline-offset:4px}
+p:last-child{border-top:1px solid var(--line);padding-top:1.35rem;margin-top:2.2rem}
+</style>
+</head>
+<body><main>
+<svg aria-hidden="true" width="50" height="50" viewBox="0 0 48 48" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<ellipse cx="21" cy="10" rx="16" ry="6"/><path d="M5 10v21c0 4 7 7 14 7M37 10v9M5 20c0 4 8 7 15 7M34 21l10 4v6c0 6-4 11-10 14-6-3-10-8-10-14v-6zM29 32l3 3 7-7"/>
+</svg>
+<h1>Personal VPS Backups</h1>
+<p>Personal VPS Backups is a private utility for one server owner. It encrypts backup snapshots on the server, copies them to the owner's Google Drive, and checks that they can be recovered. It can run while the owner's computers are asleep.</p>
+<p>The utility uses the owner's Google authorization to check available storage, upload encrypted backups, and download them for recovery. It requests access only to files it creates or the owner explicitly makes available to it. There is no public sign-up.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main></body>
+</html>
